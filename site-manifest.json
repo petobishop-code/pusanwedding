@@ -166,6 +166,27 @@
     "gallery": [],
     "gallerySource": "",
     "verifyFiles": [],
-    "verifySource": ""
+    "verifySource": "",
+    "fairImages": [
+      "부산더블혜택웨딩박람회.webp",
+      "부산라모르웨딩박람회.webp",
+      "부산롯데백화점웨딩엑스포.webp",
+      "부산웨딩박람회.webp",
+      "부산찰스웨딩박람회.webp",
+      "부산투어민허니문초대전.webp",
+      "부산KNN방송국웨딩박람회.webp",
+      "부산KNN웨딩엑스포.webp",
+      "부산W웨딩시티웨딩박람회.webp",
+      "부산W웨딩신세계센텀웨딩박람회.webp",
+      "울산롯데백화점웨딩박람회.webp",
+      "울산반하나허니문박람회.webp",
+      "창원롯데백화점웨딩박람회.webp",
+      "창원웨딩박람회.webp",
+      "창원인터내셔널호텔웨딩박람회.webp",
+      "창원프리마베라웨딩박람회.webp",
+      "BWB부산벡스코웨딩박람회.webp"
+    ],
+    "fairImagesSource": "brands/pusanwedding/fairs",
+    "heroImageSource": "brands/pusanwedding/hero.webp"
   }
 }
