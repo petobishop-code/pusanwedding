@@ -7,12 +7,157 @@
   "siteUrl": "https://pusanwedding.vercel.app",
   "pages": [
     {
-      "file": "부산웨딩박람회.html",
-      "keyword": "부산웨딩박람회",
+      "file": "부산더블혜택웨딩박람회.html",
+      "keyword": "부산 더블혜택 웨딩박람회",
       "region": "부산",
       "service": "웨딩박람회",
-      "title": "부산웨딩박람회 일정 | 부산웨딩박람회",
-      "description": "부산웨딩박람회 참여 업체와 프로모션 특전을 한곳에. 무료초대권 신청은 각 박람회 신청 버튼에서."
+      "title": "부산 더블혜택 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 더블혜택 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/LOQI92OJxc"
+    },
+    {
+      "file": "부산라모르웨딩박람회.html",
+      "keyword": "부산 라모르 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 라모르 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 라모르 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/SO0299MJDg"
+    },
+    {
+      "file": "부산롯데백화점웨딩엑스포.html",
+      "keyword": "부산 롯데백화점 웨딩엑스포",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 롯데백화점 웨딩엑스포 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 롯데백화점 웨딩엑스포 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/YLoADdrbgU"
+    },
+    {
+      "file": "부산웨딩박람회.html",
+      "keyword": "부산 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/LOQI92OJxc"
+    },
+    {
+      "file": "부산찰스웨딩박람회.html",
+      "keyword": "부산 찰스 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 찰스 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 찰스 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/YnMW6eOiUJ"
+    },
+    {
+      "file": "부산투어민허니문초대전.html",
+      "keyword": "부산 투어민 허니문초대전",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 투어민 허니문초대전 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 투어민 허니문초대전 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/AcePupJWF6"
+    },
+    {
+      "file": "부산KNN방송국웨딩박람회.html",
+      "keyword": "부산 KNN 방송국 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 KNN 방송국 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 KNN 방송국 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/IIBQpcZBZO"
+    },
+    {
+      "file": "부산KNN웨딩엑스포.html",
+      "keyword": "부산 KNN 웨딩엑스포",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 KNN 웨딩엑스포 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 KNN 웨딩엑스포 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/10OMZg0DPSC"
+    },
+    {
+      "file": "부산W웨딩시티웨딩박람회.html",
+      "keyword": "부산 W웨딩시티 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 W웨딩시티 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 W웨딩시티 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/RjM9JP4hdc"
+    },
+    {
+      "file": "부산W웨딩신세계센텀웨딩박람회.html",
+      "keyword": "부산 W웨딩 신세계센텀 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "부산 W웨딩 신세계센텀 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "부산 W웨딩 신세계센텀 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/IMrka2f2yA"
+    },
+    {
+      "file": "울산롯데백화점웨딩박람회.html",
+      "keyword": "울산 롯데백화점 웨딩박람회",
+      "region": "울산",
+      "service": "웨딩박람회",
+      "title": "울산 롯데백화점 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "울산 롯데백화점 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/D8avXLYA5m"
+    },
+    {
+      "file": "울산반하나허니문박람회.html",
+      "keyword": "울산 반하나 허니문박람회",
+      "region": "울산",
+      "service": "웨딩박람회",
+      "title": "울산 반하나 허니문박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "울산 반하나 허니문박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/zSh4LNTEY2"
+    },
+    {
+      "file": "창원롯데백화점웨딩박람회.html",
+      "keyword": "창원 롯데백화점 웨딩박람회",
+      "region": "창원",
+      "service": "웨딩박람회",
+      "title": "창원 롯데백화점 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "창원 롯데백화점 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/ZfXRUhsOCl"
+    },
+    {
+      "file": "창원웨딩박람회.html",
+      "keyword": "창원 웨딩박람회",
+      "region": "창원",
+      "service": "웨딩박람회",
+      "title": "창원 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "창원 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/L9ITINvvbp"
+    },
+    {
+      "file": "창원인터내셔널호텔웨딩박람회.html",
+      "keyword": "창원 인터내셔널 호텔 웨딩박람회",
+      "region": "창원",
+      "service": "웨딩박람회",
+      "title": "창원 인터내셔널 호텔 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "창원 인터내셔널 호텔 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/FqD0vuXnHV"
+    },
+    {
+      "file": "창원프리마베라웨딩박람회.html",
+      "keyword": "창원 프리마베라 웨딩박람회",
+      "region": "창원",
+      "service": "웨딩박람회",
+      "title": "창원 프리마베라 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "창원 프리마베라 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/XtwCqyEBAs"
+    },
+    {
+      "file": "BWB부산벡스코웨딩박람회.html",
+      "keyword": "BWB 부산 벡스코 웨딩박람회",
+      "region": "부산",
+      "service": "웨딩박람회",
+      "title": "BWB 부산 벡스코 웨딩박람회 무료신청·일정 안내 | 부산웨딩박람회",
+      "description": "BWB 부산 벡스코 웨딩박람회 무료초대권 신청과 참여 혜택 안내. 사전 신청 시 사은품 증정, 스드메·예식홀 특전 비교.",
+      "applyLink": "https://replyalba.com/pt/B2VsSropw9"
     }
   ],
   "assets": {
