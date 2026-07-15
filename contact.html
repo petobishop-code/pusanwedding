@@ -82,31 +82,102 @@ blockquote{margin:0 0 8px;padding:20px 26px;background:#0f172a;color:#e0f2fe;bor
 .gallery-grid figcaption{margin-top:8px;font-size:13px;color:#64748b;font-weight:600}
 @media(max-width:800px){.grid,.keypoints,.steps,.link-grid,.banner-strip{grid-template-columns:1fr}.photo-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}.header h1{font-size:30px}}
 
-.cta{background:linear-gradient(135deg,#ec4899,#be185d)}
-.btn-call{background:#ec4899;box-shadow:0 10px 26px rgba(236,72,153,.45)}
-.article h2{border-bottom-color:#ec4899}
-.article h3{color:#be185d}
-.event-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.event-card{background:#fff;border:1px solid #f3d9e4;border-radius:22px;padding:24px;box-shadow:0 12px 30px rgba(190,24,93,.08)}
-.event-card h3{font-size:21px;margin:0 0 14px;color:#9d174d}
-.event-meta{margin:0 0 16px;font-size:15px}
-.event-meta div{display:flex;gap:10px;padding:5px 0;border-bottom:1px dashed #f1e0e8}
-.event-meta dt{flex:0 0 44px;font-weight:800;color:#9d174d}
-.event-meta dd{margin:0;color:#475569}
-.event-benefit-title{margin:0 0 8px;font-weight:900;color:#be185d}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500&display=swap');
+
+:root{
+  --ivory:#F7F1E6; --paper:#FFFDF8; --wine:#3C1F2B; --wine-deep:#2A1420;
+  --gold:#A9843E; --gold-2:#C6A867; --gold-line:rgba(169,132,62,.32);
+  --ink:#33272B; --muted:#8A7A6E;
+}
+
+/* 명조 제목 · 얇은 고딕 본문 — 청첩장 조판 */
+body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-weight:400}
+
+/* HEADER — 골드 헤어라인으로 액자처럼 두른 각인 청첩장 */
+.header{position:relative;background:radial-gradient(130% 150% at 50% -30%, #53303F 0%, var(--wine) 55%, var(--wine-deep) 100%);color:#F3E6D5;padding:66px 24px 58px}
+.header::before{content:"";position:absolute;inset:16px;border:1px solid rgba(198,168,103,.45);pointer-events:none}
+.header h1{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:46px;letter-spacing:.02em;margin:0;color:#F6ECDC;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+.header h1::after{content:"\25C6";display:block;color:var(--gold-2);font-size:11px;margin:20px 0 16px}
+.header .services{font-size:14px;font-weight:400;letter-spacing:.32em;color:var(--gold-2);margin:0 0 12px}
+.header .notice{font-size:15px;color:#D8C4B2;margin:0 0 28px;font-weight:300}
+.header-cta{gap:14px}
+.btn-call,.btn-kakao{border-radius:1px;font-family:'Noto Sans KR',sans-serif;font-weight:500;font-size:15px;letter-spacing:.06em;padding:15px 30px}
+.btn-call{background:var(--gold);color:var(--wine-deep);border:1px solid var(--gold);box-shadow:none}
+.btn-call:hover{background:var(--gold-2);transform:translateY(-1px)}
+.btn-kakao{background:transparent;color:#F3E6D5;border:1px solid rgba(198,168,103,.55)}
+.btn-kakao:hover{background:rgba(198,168,103,.14)}
+
+/* NAV — 아이보리 마스트헤드, 골드 헤어라인 */
+.nav{background:var(--ivory);color:var(--wine);border-top:1px solid var(--gold-line);border-bottom:1px solid var(--gold-line);box-shadow:none;padding:16px 20px}
+.nav a{color:var(--wine);font-size:14px;letter-spacing:.08em;font-weight:500;margin:6px 14px}
+.nav a:hover{color:var(--gold)}
+.nav-more{border:1px solid var(--gold);color:var(--gold);border-radius:1px}
+.nav-more:hover{background:var(--gold);color:#fff}
+
+.banner-strip a{border-radius:2px;box-shadow:0 18px 44px rgba(60,31,43,.16)}
+
+/* 홈 카드 */
+.card{background:var(--paper);border:1px solid var(--gold-line);border-radius:2px;box-shadow:0 18px 44px rgba(60,31,43,.06)}
+.card h3{font-family:'Nanum Myeongjo',serif;font-weight:700;color:var(--wine)}
+.card p{color:var(--muted);font-weight:300}
+.home-title{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:30px;color:var(--wine);margin:0 0 12px;letter-spacing:.01em}
+.home-title::after{content:"";display:block;width:44px;height:1.5px;background:var(--gold);margin:16px 0 0}
+.home-sub{color:var(--muted);margin:0 0 30px;font-weight:300}
+.link-card{background:var(--paper);border:1px solid var(--gold-line);border-radius:2px;color:var(--wine);box-shadow:0 12px 28px rgba(60,31,43,.05);font-family:'Nanum Myeongjo',serif;font-weight:700}
+.link-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.link-card span{color:var(--muted);font-weight:400}
+.region-block h3{font-family:'Nanum Myeongjo',serif;color:var(--wine)}
+
+/* ARTICLE — 매거진 조판. h2 아래 짧은 골드 룰 */
+.article h2{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:29px;color:var(--wine);padding-bottom:0;border-bottom:0;letter-spacing:.01em}
+.article h2::after{content:"";display:block;width:44px;height:1.5px;background:var(--gold);margin-top:16px}
+.article h3{font-family:'Nanum Myeongjo',serif;color:var(--gold);font-weight:700}
+.article p{color:var(--ink);font-weight:300;line-height:1.9}
+
+/* 박람회 카드 — 골드 상단선의 초대장 */
+.event-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.event-card{background:var(--paper);border:1px solid var(--gold-line);border-top:2px solid var(--gold);border-radius:2px;padding:30px 28px;box-shadow:0 20px 50px rgba(60,31,43,.08)}
+.event-card h3{font-family:'Nanum Myeongjo',serif;font-size:22px;font-weight:700;margin:0 0 18px;color:var(--wine)}
+.event-meta{margin:0 0 20px;font-size:15px}
+.event-meta div{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #efe6d5}
+.event-meta dt{flex:0 0 40px;font-weight:500;color:var(--gold);letter-spacing:.04em}
+.event-meta dd{margin:0;color:var(--ink);font-weight:300}
+.event-benefit-title{margin:0 0 12px;font-size:12px;font-weight:500;letter-spacing:.24em;color:var(--gold)}
 .event-benefits{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.event-benefits li{background:#fdf2f8;border:1px solid #fbcfe8;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;color:#9d174d}
-.event-note{margin-top:16px;font-size:14px;color:#94a3b8}
-.checklist{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.checklist-group{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:22px}
-.checklist-group h3{font-size:18px;margin:0 0 12px;color:#be185d}
+.event-benefits li{background:transparent;border:1px solid var(--gold-line);border-radius:1px;padding:7px 13px;font-size:13px;font-weight:400;color:#6b4a2f}
+.event-note{margin-top:18px;font-size:13px;color:var(--muted);font-weight:300}
+
+/* 체크리스트 */
+.checklist{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.checklist-group{background:var(--paper);border:1px solid var(--gold-line);border-radius:2px;padding:26px 24px;box-shadow:0 14px 34px rgba(60,31,43,.05)}
+.checklist-group h3{font-family:'Nanum Myeongjo',serif;font-size:18px;margin:0 0 16px;color:var(--wine)}
 .checklist-group ul{margin:0;padding:0;list-style:none}
-.checklist-group li{padding:7px 0 7px 24px;position:relative;color:#334155;font-size:15px}
-.checklist-group li::before{content:"☑";position:absolute;left:0;color:#ec4899;font-weight:900}
-.faq-item{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px 22px;margin-bottom:10px}
-.faq-item summary{cursor:pointer;font-weight:800;font-size:17px;color:#0f172a}
-.faq-item p{margin:12px 0 0;color:#475569}
-@media(max-width:800px){.event-grid,.checklist{grid-template-columns:1fr}}
+.checklist-group li{padding:8px 0 8px 22px;position:relative;color:var(--ink);font-size:15px;font-weight:300}
+.checklist-group li::before{content:"\2713";position:absolute;left:0;top:8px;color:var(--gold);font-size:12px;font-weight:700}
+
+/* FAQ — 헤어라인으로 구분한 매거진 목록 */
+.faq-item{background:transparent;border:0;border-bottom:1px solid var(--gold-line);border-radius:0;padding:22px 2px;margin-bottom:0;box-shadow:none}
+.faq-item summary{cursor:pointer;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:18px;color:var(--wine);list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::before{content:"\002B";float:right;color:var(--gold);font-weight:400;font-size:20px;line-height:1}
+.faq-item[open] summary::before{content:"\2212"}
+.faq-item[open] summary{color:var(--gold)}
+.faq-item p{margin:14px 0 0;color:var(--ink);font-weight:300;line-height:1.85}
+
+/* CTA — 딥 와인 · 골드 버튼 */
+.cta{background:linear-gradient(135deg,var(--wine),var(--wine-deep));border-radius:2px;box-shadow:0 26px 60px rgba(42,20,32,.32);position:relative}
+.cta::before{content:"";position:absolute;inset:12px;border:1px solid rgba(198,168,103,.4);pointer-events:none}
+.cta-eyebrow{font-size:12px;letter-spacing:.28em;color:var(--gold-2);margin:0 0 14px}
+.cta h2{font-family:'Nanum Myeongjo',serif;font-weight:700;color:#F6ECDC;border:0}
+.cta h2::after{display:none}
+.cta p{color:#D8C4B2;font-weight:300}
+.btn{background:var(--gold);color:var(--wine-deep);border-radius:1px;font-weight:500;letter-spacing:.05em;padding:15px 32px}
+.btn:hover{background:var(--gold-2)}
+
+/* FOOTER */
+.footer{background:var(--wine-deep);color:#C9B79E;border-top:1px solid rgba(198,168,103,.4);font-weight:300;letter-spacing:.02em}
+
+@media(max-width:800px){.event-grid,.checklist{grid-template-columns:1fr}.header h1{font-size:34px}}
 </style>
 </head>
 <body>
@@ -116,6 +187,7 @@ blockquote{margin:0 0 8px;padding:20px 26px;background:#0f172a;color:#e0f2fe;bor
   <p class="notice">사전 신청 시 무료초대권 + 사은품 증정</p>
   <div class="header-cta">
     <a class="btn-call" href="tel:010-7601-1156">전화상담 010-7601-1156</a>
+    <button class="btn-kakao" type="button" onclick="navigator.clipboard.writeText('hhssoohso');this.textContent='카카오톡 ID 복사됨 ✓'">카카오톡 hhssoohso</button>
   </div>
 </header>
 <nav class="nav">
