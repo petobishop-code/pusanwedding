@@ -1,8 +1,8 @@
 {
   "brandName": "부산웨딩박람회",
   "brandSlug": "pusanwedding",
-  "phone": "010-7601-1156",
-  "kakaoId": "hhssoohso",
+  "phone": "",
+  "kakaoId": "",
   "industry": "웨딩",
   "siteUrl": "https://pusanwedding.vercel.app",
   "pages": [
@@ -12,7 +12,7 @@
       "region": "부산",
       "service": "웨딩박람회",
       "title": "부산웨딩박람회 일정 | 부산웨딩박람회",
-      "description": "부산웨딩박람회 일정과 참여 업체, 프로모션 특전 안내. 무료초대권 신청 010-7601-1156"
+      "description": "부산웨딩박람회 참여 업체와 프로모션 특전을 한곳에. 무료초대권 신청은 각 박람회 신청 버튼에서."
     }
   ],
   "assets": {

@@ -4,18 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>부산웨딩박람회 | 웨딩</title>
-<meta name="description" content="부산웨딩박람회 부산 웨딩박람회 일정과 무료초대권 안내. 010-7601-1156">
+<meta name="description" content="부산웨딩박람회 — 부산·경남 웨딩박람회를 한곳에 모았습니다. 무료초대권 신청과 프로모션 특전 안내.">
 <link rel="canonical" href="https://pusanwedding.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="부산웨딩박람회 | 웨딩">
-<meta property="og:description" content="부산웨딩박람회 부산 웨딩박람회 일정과 무료초대권 안내. 010-7601-1156">
+<meta property="og:description" content="부산웨딩박람회 — 부산·경남 웨딩박람회를 한곳에 모았습니다. 무료초대권 신청과 프로모션 특전 안내.">
 <meta property="og:url" content="https://pusanwedding.vercel.app/">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "부산웨딩박람회",
   "url": "https://pusanwedding.vercel.app",
-  "telephone": "010-7601-1156",
   "areaServed": [
     "부산"
   ],
@@ -54,6 +53,8 @@ a{text-decoration:none;color:inherit}
 .cta{background:#0ea5e9;color:#fff;border-radius:28px;padding:42px;text-align:center}
 .cta h2{font-size:36px;margin:0 0 10px;color:#fff;border:0}
 .btn{display:inline-block;margin-top:18px;background:#fde047;color:#111;padding:16px 26px;border-radius:999px;font-weight:900}
+button.btn{border:0;cursor:pointer;font-family:inherit;font-size:15px}
+.cta .btn{margin:18px 8px 0}
 .footer{background:#020617;color:#cbd5e1;text-align:center;padding:34px 20px}
 .article{max-width:900px}
 .article .block{margin-bottom:44px}
@@ -90,10 +91,9 @@ blockquote{margin:0 0 8px;padding:20px 26px;background:#0f172a;color:#e0f2fe;bor
   --ink:#33272B; --muted:#8A7A6E;
 }
 
-/* 명조 제목 · 얇은 고딕 본문 — 청첩장 조판 */
 body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-weight:400}
 
-/* HEADER — 골드 헤어라인으로 액자처럼 두른 각인 청첩장 */
+/* HEADER — 골드 헤어라인 액자 청첩장 */
 .header{position:relative;background:radial-gradient(130% 150% at 50% -30%, #53303F 0%, var(--wine) 55%, var(--wine-deep) 100%);color:#F3E6D5;padding:66px 24px 58px}
 .header::before{content:"";position:absolute;inset:16px;border:1px solid rgba(198,168,103,.45);pointer-events:none}
 .header h1{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:46px;letter-spacing:.02em;margin:0;color:#F6ECDC;text-shadow:0 2px 20px rgba(0,0,0,.3)}
@@ -107,14 +107,14 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
 .btn-kakao{background:transparent;color:#F3E6D5;border:1px solid rgba(198,168,103,.55)}
 .btn-kakao:hover{background:rgba(198,168,103,.14)}
 
-/* NAV — 아이보리 마스트헤드, 골드 헤어라인 */
+/* NAV */
 .nav{background:var(--ivory);color:var(--wine);border-top:1px solid var(--gold-line);border-bottom:1px solid var(--gold-line);box-shadow:none;padding:16px 20px}
 .nav a{color:var(--wine);font-size:14px;letter-spacing:.08em;font-weight:500;margin:6px 14px}
 .nav a:hover{color:var(--gold)}
 .nav-more{border:1px solid var(--gold);color:var(--gold);border-radius:1px}
 .nav-more:hover{background:var(--gold);color:#fff}
 
-.banner-strip a{border-radius:2px;box-shadow:0 18px 44px rgba(60,31,43,.16)}
+.banner-strip a,.banner-strip .banner-item{border-radius:2px;box-shadow:0 18px 44px rgba(60,31,43,.16)}
 
 /* 홈 카드 */
 .card{background:var(--paper);border:1px solid var(--gold-line);border-radius:2px;box-shadow:0 18px 44px rgba(60,31,43,.06)}
@@ -123,29 +123,23 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
 .home-title{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:30px;color:var(--wine);margin:0 0 12px;letter-spacing:.01em}
 .home-title::after{content:"";display:block;width:44px;height:1.5px;background:var(--gold);margin:16px 0 0}
 .home-sub{color:var(--muted);margin:0 0 30px;font-weight:300}
-.link-card{background:var(--paper);border:1px solid var(--gold-line);border-radius:2px;color:var(--wine);box-shadow:0 12px 28px rgba(60,31,43,.05);font-family:'Nanum Myeongjo',serif;font-weight:700}
-.link-card:hover{border-color:var(--gold);transform:translateY(-2px)}
-.link-card span{color:var(--muted);font-weight:400}
-.region-block h3{font-family:'Nanum Myeongjo',serif;color:var(--wine)}
 
-/* ARTICLE — 매거진 조판. h2 아래 짧은 골드 룰 */
+/* ARTICLE 조판 */
 .article h2{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:29px;color:var(--wine);padding-bottom:0;border-bottom:0;letter-spacing:.01em}
 .article h2::after{content:"";display:block;width:44px;height:1.5px;background:var(--gold);margin-top:16px}
 .article h3{font-family:'Nanum Myeongjo',serif;color:var(--gold);font-weight:700}
 .article p{color:var(--ink);font-weight:300;line-height:1.9}
 
-/* 박람회 카드 — 골드 상단선의 초대장 */
-.event-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.event-card{background:var(--paper);border:1px solid var(--gold-line);border-top:2px solid var(--gold);border-radius:2px;padding:30px 28px;box-shadow:0 20px 50px rgba(60,31,43,.08)}
-.event-card h3{font-family:'Nanum Myeongjo',serif;font-size:22px;font-weight:700;margin:0 0 18px;color:var(--wine)}
-.event-meta{margin:0 0 20px;font-size:15px}
-.event-meta div{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #efe6d5}
-.event-meta dt{flex:0 0 40px;font-weight:500;color:var(--gold);letter-spacing:.04em}
-.event-meta dd{margin:0;color:var(--ink);font-weight:300}
-.event-benefit-title{margin:0 0 12px;font-size:12px;font-weight:500;letter-spacing:.24em;color:var(--gold)}
-.event-benefits{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.event-benefits li{background:transparent;border:1px solid var(--gold-line);border-radius:1px;padding:7px 13px;font-size:13px;font-weight:400;color:#6b4a2f}
-.event-note{margin-top:18px;font-size:13px;color:var(--muted);font-weight:300}
+/* 박람회 링크 카드 */
+.cat-title{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:29px;color:var(--wine);margin:0 0 22px;letter-spacing:.01em}
+.cat-title::after{content:"";display:block;width:44px;height:1.5px;background:var(--gold);margin-top:16px}
+.fair-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.fair-card{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--paper);border:1px solid var(--gold-line);border-left:3px solid var(--gold);border-radius:2px;padding:22px 24px;box-shadow:0 12px 30px rgba(60,31,43,.06);transition:transform .15s,box-shadow .15s,border-color .15s}
+.fair-card:hover{transform:translateY(-2px);box-shadow:0 20px 44px rgba(60,31,43,.14);border-left-color:var(--gold-2)}
+.fair-name{font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:18px;color:var(--wine)}
+.fair-apply{flex:0 0 auto;font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--gold);white-space:nowrap}
+.fair-card:hover .fair-apply{color:var(--wine)}
+.fair-note{color:var(--muted);font-weight:300;font-size:14px}
 
 /* 체크리스트 */
 .checklist{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -155,7 +149,7 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
 .checklist-group li{padding:8px 0 8px 22px;position:relative;color:var(--ink);font-size:15px;font-weight:300}
 .checklist-group li::before{content:"\2713";position:absolute;left:0;top:8px;color:var(--gold);font-size:12px;font-weight:700}
 
-/* FAQ — 헤어라인으로 구분한 매거진 목록 */
+/* FAQ */
 .faq-item{background:transparent;border:0;border-bottom:1px solid var(--gold-line);border-radius:0;padding:22px 2px;margin-bottom:0;box-shadow:none}
 .faq-item summary{cursor:pointer;font-family:'Nanum Myeongjo',serif;font-weight:700;font-size:18px;color:var(--wine);list-style:none}
 .faq-item summary::-webkit-details-marker{display:none}
@@ -164,7 +158,7 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
 .faq-item[open] summary{color:var(--gold)}
 .faq-item p{margin:14px 0 0;color:var(--ink);font-weight:300;line-height:1.85}
 
-/* CTA — 딥 와인 · 골드 버튼 */
+/* CTA / 대표 신청 배너 */
 .cta{background:linear-gradient(135deg,var(--wine),var(--wine-deep));border-radius:2px;box-shadow:0 26px 60px rgba(42,20,32,.32);position:relative}
 .cta::before{content:"";position:absolute;inset:12px;border:1px solid rgba(198,168,103,.4);pointer-events:none}
 .cta-eyebrow{font-size:12px;letter-spacing:.28em;color:var(--gold-2);margin:0 0 14px}
@@ -173,11 +167,12 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
 .cta p{color:#D8C4B2;font-weight:300}
 .btn{background:var(--gold);color:var(--wine-deep);border-radius:1px;font-weight:500;letter-spacing:.05em;padding:15px 32px}
 .btn:hover{background:var(--gold-2)}
+.btn-apply{font-size:16px;padding:17px 38px}
 
 /* FOOTER */
 .footer{background:var(--wine-deep);color:#C9B79E;border-top:1px solid rgba(198,168,103,.4);font-weight:300;letter-spacing:.02em}
 
-@media(max-width:800px){.event-grid,.checklist{grid-template-columns:1fr}.header h1{font-size:34px}}
+@media(max-width:800px){.fair-grid,.checklist{grid-template-columns:1fr}.header h1{font-size:34px}}
 </style>
 </head>
 <body>
@@ -186,8 +181,7 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
   <p class="services">웨딩박람회 일정 · 무료초대권 · 혼수 혜택</p>
   <p class="notice">사전 신청 시 무료초대권 + 사은품 증정</p>
   <div class="header-cta">
-    <a class="btn-call" href="tel:010-7601-1156">전화상담 010-7601-1156</a>
-    <button class="btn-kakao" type="button" onclick="navigator.clipboard.writeText('hhssoohso');this.textContent='카카오톡 ID 복사됨 ✓'">카카오톡 hhssoohso</button>
+    
   </div>
 </header>
 <nav class="nav">
@@ -196,35 +190,104 @@ body{background:var(--ivory);color:var(--ink);font-family:'Noto Sans KR',sans-se
   <a href="/contact.html">문의</a>
 </nav>
 
+
+<section class="section">
+  <div class="cta apply-hero">
+    <p class="cta-eyebrow">FREE APPLICATION</p>
+    <h2>부산웨딩박람회 무료 신청</h2>
+    <p>버튼을 누르면 바로 무료 신청 페이지로 연결됩니다.</p>
+    <a class="btn btn-apply" href="https://replyalba.com/pt/LOQI92OJxc" target="_blank" rel="noopener noreferrer">웨딩박람회 무료 신청하기 →</a>
+  </div>
+</section>
 <section class="section">
   <div class="grid">
-    <div class="card"><h3>박람회 일정 한눈에</h3><p>지역별 웨딩박람회 일정과 참여 업체를 정리했습니다.</p></div>
-    <div class="card"><h3>무료초대권</h3><p>사전 신청하면 상담 예약과 사은품을 함께 받습니다.</p></div>
-    <div class="card"><h3>혜택 비교</h3><p>혼수 선불카드, 페이백 등 특전을 한자리에서 비교하세요.</p></div>
+    <div class="card"><h3>박람회 한곳에</h3><p>부산·경남 지역 웨딩박람회를 한 페이지에 모았습니다.</p></div>
+    <div class="card"><h3>무료 신청</h3><p>원하는 박람회 버튼을 누르면 바로 신청 페이지로 연결됩니다.</p></div>
+    <div class="card"><h3>사은품·특전</h3><p>사전 신청자에게 무료초대권과 사은품이 제공됩니다.</p></div>
   </div>
 </section>
 
 <section class="section">
-  <h2 class="home-title">지역별 웨딩박람회</h2>
-  <p class="home-sub">부산 웨딩박람회 일정을 확인하세요.</p>
-  <div class="link-grid">
-      <a class="link-card" href="/%EB%B6%80%EC%82%B0%EC%9B%A8%EB%94%A9%EB%B0%95%EB%9E%8C%ED%9A%8C.html">
-        부산웨딩박람회
-        <span>부산웨딩박람회 일정과 참여 업체, 프로모션 특전 안내. 무료초대권 신청 010-7601-1156</span>
+  <h2 class="cat-title">부산 웨딩박람회</h2>
+  <div class="fair-grid">
+      <a class="fair-card" href="https://replyalba.com/pt/LOQI92OJxc" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/10OMZg0DPSC" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 KNN 웨딩엑스포</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/YLoADdrbgU" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 롯데백화점 웨딩엑스포</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/IMrka2f2yA" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 W웨딩 신세계센텀 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/RjM9JP4hdc" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 W웨딩시티 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/B2VsSropw9" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">BWB 부산 벡스코 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/LOQI92OJxc" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 더블혜택 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/SO0299MJDg" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 라모르 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/IIBQpcZBZO" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 KNN 방송국 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/YnMW6eOiUJ" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 찰스 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/AcePupJWF6" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">부산 투어민 허니문초대전</span>
+        <span class="fair-apply">무료신청 →</span>
       </a>
   </div>
 </section>
 
 <section class="section">
-  <div class="cta">
-    <p class="cta-eyebrow">FREE INVITATION</p>
-    <h2>부산웨딩박람회 무료초대권 신청</h2>
-    <p>사전 신청하시면 상담 예약과 사은품을 안내해드립니다.</p>
-    <a class="btn" href="tel:010-7601-1156">전화 신청 010-7601-1156</a>
+  <h2 class="cat-title">경남 웨딩박람회</h2>
+  <div class="fair-grid">
+      <a class="fair-card" href="https://replyalba.com/pt/D8avXLYA5m" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">울산 롯데백화점 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/zSh4LNTEY2" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">울산 반하나 허니문박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/ZfXRUhsOCl" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">창원 롯데백화점 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/FqD0vuXnHV" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">창원 인터내셔널 호텔 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/L9ITINvvbp" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">창원 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
+      <a class="fair-card" href="https://replyalba.com/pt/XtwCqyEBAs" target="_blank" rel="noopener noreferrer">
+        <span class="fair-name">창원 프리마베라 웨딩박람회</span>
+        <span class="fair-apply">무료신청 →</span>
+      </a>
   </div>
 </section>
 <footer class="footer">
-  <p>부산웨딩박람회 | 웨딩 | 대표전화 010-7601-1156</p>
+  <p>부산웨딩박람회 | 웨딩</p>
 </footer>
 </body>
 </html>
