@@ -165,8 +165,10 @@
     "bannerSource": "",
     "gallery": [],
     "gallerySource": "",
-    "verifyFiles": [],
-    "verifySource": "",
+    "verifyFiles": [
+      "naver89e09f659e1c6adaf45a359679752812.html"
+    ],
+    "verifySource": "brands/pusanwedding/verify",
     "fairImages": [
       "부산더블혜택웨딩박람회.webp",
       "부산라모르웨딩박람회.webp",
@@ -188,6 +190,9 @@
     ],
     "fairImagesSource": "brands/pusanwedding/fairs",
     "heroImageSource": "brands/pusanwedding/hero.webp",
-    "headerImageSource": "brands/pusanwedding/header.webp"
+    "headerImageSource": "brands/pusanwedding/header.webp",
+    "photos": [],
+    "photosSource": "",
+    "customArticles": {}
   }
 }
